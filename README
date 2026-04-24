@@ -1,0 +1,35 @@
+# 📊 Business Sales Performance Analytics
+**Future Interns – Data Science & Analytics | Task 1 (2026)**
+
+## 🎯 Objective
+Analyze 10,000+ Superstore transactions to uncover revenue trends,
+top products, regional profitability, and actionable business recommendations.
+
+## 📈 Key Business Insights
+| # | Insight |
+|---|---------|
+| 1 | West region leads in revenue & profit margin |
+| 2 | Tables & Bookcases sub-categories are loss-making |
+| 3 | Discounts above 40% consistently destroy margins |
+| 4 | Q4 (Nov–Dec) drives peak revenue every year |
+| 5 | Technology category has the highest profitability |
+
+## 🛠️ Tools & Libraries
+Python · Pandas · Matplotlib · Seaborn · Plotly · OpenPyXL
+
+## 📂 Project Structure
+| File | Description |
+|------|-------------|
+| `Sales_Performance_Analytics.ipynb` | Full analysis notebook |
+| `sales_analytics_summary.xlsx` | Exported KPI tables |
+| `business_insights.txt` | Auto-generated business recommendations |
+| `charts/` | All visualizations (PNG + interactive HTML) |
+
+## 🚀 How to Run
+```bash
+pip install pandas matplotlib seaborn plotly openpyxl
+jupyter notebook Sales_Performance_Analytics.ipynb
+```
+
+---
+*Completed as part of Future Interns Data Science Internship – Task 1 | 2026*
